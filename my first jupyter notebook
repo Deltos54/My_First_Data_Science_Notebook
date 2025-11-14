@@ -1,0 +1,139 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "783102d8",
+   "metadata": {},
+   "source": [
+    "\n",
+    "# 🌟 My First Data Science Notebook  \n",
+    "**Author:** Mandeep Singh  \n",
+    "**Course:** IBM Tools for Data Science  \n",
+    "**Date:** 14 November 2025  \n",
+    "\n",
+    "Welcome to my beautifully structured Data Science notebook!  \n",
+    "This notebook contains all exercises required for the Coursera peer-graded assignment.\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c1d5ffe1",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## 📘 Introduction  \n",
+    "This notebook demonstrates basic Jupyter Notebook operations, Markdown formatting,  \n",
+    "Python arithmetic, lists, tables, and more — exactly as required in the assignment.\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0460814b",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## 🧪 Data Science Languages  \n",
+    "Below is an ordered list of widely used Data Science languages:\n",
+    "\n",
+    "1. **Python**\n",
+    "2. **R**\n",
+    "3. **SQL**\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ee150a6c",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## 📚 Popular Data Science Libraries  \n",
+    "Some important libraries used in Data Science include:\n",
+    "\n",
+    "1. **Pandas**\n",
+    "2. **NumPy**\n",
+    "3. **Matplotlib**\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "746a22ff",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## 🧰 Data Science Tools  \n",
+    "Below is a table of common Data Science tools:\n",
+    "\n",
+    "| Tool      | Description                |\n",
+    "|-----------|----------------------------|\n",
+    "| Jupyter   | Interactive notebook tool  |\n",
+    "| RStudio   | IDE for R programming      |\n",
+    "| GitHub    | Version control platform   |\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "42ef08fa",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## ➗ Arithmetic Examples  \n",
+    "Below are some simple arithmetic operations performed using Python.\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d4d14dc5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "\n",
+    "# Multiplying and adding numbers\n",
+    "result = (5 * 6) + 10\n",
+    "result\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c24fdf3e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "\n",
+    "# Converting hours to minutes\n",
+    "hours = 3\n",
+    "minutes = hours * 60\n",
+    "minutes\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8911586f",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## 🎯 Notebook Objectives  \n",
+    "- Learn Jupyter basics  \n",
+    "- Practice Markdown  \n",
+    "- Practice Python arithmetic  \n",
+    "- Display Data Science tools, languages, and libraries  \n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fb8b6613",
+   "metadata": {},
+   "source": [
+    "\n",
+    "## 👤 Author Details  \n",
+    "**Name:** Mandeep Singh  \n",
+    "**Course:** Tools for Data Science  \n",
+    "**Platform:** Coursera  \n"
+   ]
+  }
+ ],
+ "metadata": {},
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
